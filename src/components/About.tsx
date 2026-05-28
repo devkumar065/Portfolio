@@ -6,11 +6,7 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          I am currently co-founder of CallHQ.ai, building real-time voice AI for
-          businesses. I am a technologist at heart with strong business judgment—
-          I enjoy going from product strategy to hands-on engineering. My background
-          spans leadership at Adobe, founding Broki and CallHQ, and shipping
-          full-stack products end to end.
+          I am Dev Kumar, a Cyber Security student focused on ethical hacking, penetration testing, and secure web development. I have hands-on experience with Linux environments, vulnerability assessment, and building security-focused tools. My goal is to identify real-world security issues and develop practical solutions. I am continuously learning and improving my skills to work on real-world cybersecurity challenges and help make digital systems more secure.
         </p>
       </div>
     </div>

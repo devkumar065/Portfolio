@@ -87,20 +87,19 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
 
             <div className="what-content-in">
-              <h3>AI & AUTOMATION</h3>
-              <h4>Workflow Intelligence for Organizations</h4>
+              <h3>ETHICAL HACKING</h3>
+              <h4>Penetration Testing & Vulnerability Assessment</h4>
               <p>
-                AI specialist helping organizations automate workflows—internal ops
-                and customer-facing—so teams ship faster with less manual work.
+                Security professional specializing in identifying vulnerabilities and weaknesses in systems—helping organizations understand and fix security issues before attackers find them.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">LLMs &amp; agents</div>
-                <div className="what-tags">Workflow design</div>
-                <div className="what-tags">RAG &amp; retrieval</div>
-                <div className="what-tags">Evals &amp; guardrails</div>
-                <div className="what-tags">Integrations</div>
-                <div className="what-tags">Product strategy</div>
+                <div className="what-tags">Penetration Testing</div>
+                <div className="what-tags">Vulnerability Assessment</div>
+                <div className="what-tags">Nmap & Wireshark</div>
+                <div className="what-tags">Metasploit</div>
+                <div className="what-tags">Network Security</div>
+                <div className="what-tags">Security Audits</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -124,21 +123,19 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>BUILD &amp; SCALE</h3>
-              <h4>Shipping AI in Production</h4>
+              <h3>SECURE DEVELOPMENT</h3>
+              <h4>Building Security-First Web Applications</h4>
               <p>
-                I build the systems behind it: APIs, data, voice/real-time, and
-                full-stack products—production-ready, not slide decks.
+                Full-stack developer focused on secure web development—building applications with security by design, implementing best practices, and ensuring data protection from ground up.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">Node.js</div>
-                <div className="what-tags">Python</div>
-                <div className="what-tags">REST &amp; real-time APIs</div>
-                <div className="what-tags">PostgreSQL</div>
-                <div className="what-tags">MongoDB</div>
-                <div className="what-tags">React</div>
-                <div className="what-tags">Cloud &amp; infra</div>
+                <div className="what-tags">React &amp; TypeScript</div>
+                <div className="what-tags">Python &amp; JavaScript</div>
+                <div className="what-tags">Web Security</div>
+                <div className="what-tags">OWASP Top 10</div>
+                <div className="what-tags">Encryption &amp; Hashing</div>
+                <div className="what-tags">Linux &amp; DevOps</div>
               </div>
               <div className="what-arrow"></div>
             </div>

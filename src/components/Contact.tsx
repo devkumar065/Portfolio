@@ -11,27 +11,31 @@ const Contact = () => {
             <h4>Connect</h4>
             <p>
               <a
-                href="https://www.linkedin.com/in/akashrmalhotra/"
+                href="https://www.linkedin.com/in/devkumar065"
                 target="_blank"
                 rel="noreferrer"
                 data-cursor="disable"
               >
-                LinkedIn — akashrmalhotra
+                LinkedIn — devkumar065
               </a>
             </p>
-            <h4>Education</h4>
             <p>
-              PGPWE (MBA), Indian Institute of Management, Lucknow — 2021–2023
+              <a
+                href="mailto:mr.devyadav065@gmail.com"
+                data-cursor="disable"
+              >
+                Email — mr.devyadav065@gmail.com
+              </a>
             </p>
-            <p>
-              B.Tech Computer Science, Manav Rachna Educational Institutions —
-              2009–2013
-            </p>
+            <h4>Available For</h4>
+            <p>Website Security Testing</p>
+            <p>Penetration Testing</p>
+            <p>Portfolio Development</p>
           </div>
           <div className="contact-box">
             <h4>Social</h4>
             <a
-              href="https://github.com/akashrmalhotra"
+              href="https://github.com/devkumar065"
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"
@@ -40,7 +44,7 @@ const Contact = () => {
               GitHub <MdArrowOutward />
             </a>
             <a
-              href="https://www.linkedin.com/in/akashrmalhotra/"
+              href="https://www.linkedin.com/in/devkumar065"
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"
@@ -49,27 +53,43 @@ const Contact = () => {
               LinkedIn <MdArrowOutward />
             </a>
             <a
-              href="https://www.youtube.com/@Leftbraincoder"
+              href="https://tryhackme.com/p/mr.devyadav065"
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"
               className="contact-social"
             >
-              YouTube <MdArrowOutward />
+              TryHackMe <MdArrowOutward />
             </a>
             <a
-              href="https://www.instagram.com/leftbraincoder/"
+              href="https://leetcode.com/u/devkumar0065/"
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"
               className="contact-social"
             >
-              Instagram <MdArrowOutward />
+              LeetCode <MdArrowOutward />
+            </a>
+            <a
+              href="https://bugcrowd.com/h/sorry_broo"
+              target="_blank"
+              rel="noreferrer"
+              data-cursor="disable"
+              className="contact-social"
+            >
+              Bug Crowd <MdArrowOutward />
+            </a>
+            <a
+              href="mailto:mr.devyadav065@gmail.com"
+              data-cursor="disable"
+              className="contact-social"
+            >
+              Email <MdArrowOutward />
             </a>
           </div>
           <div className="contact-box">
             <h2>
-              Designed and Developed <br /> by <span>Akash Malhotra</span>
+              Designed and Developed <br /> by <span>Dev Kumar</span>
             </h2>
             <h5>
               <MdCopyright /> 2026
